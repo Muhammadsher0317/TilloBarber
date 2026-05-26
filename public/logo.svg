@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none">
+  <defs>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#D4AF37"/>
+      <stop offset="50%" stop-color="#FFD700"/>
+      <stop offset="100%" stop-color="#B8860B"/>
+    </linearGradient>
+  </defs>
+  <circle cx="50" cy="50" r="48" stroke="url(#gold)" stroke-width="3"/>
+  <path d="M50 20 L55 38 L72 30 L62 45 L78 55 L60 58 L62 78 L50 64 L38 78 L40 58 L22 55 L38 45 L28 30 L45 38 Z" fill="url(#gold)"/>
+  <circle cx="50" cy="50" r="6" fill="#1a1a1a"/>
+  <text x="50" y="84" text-anchor="middle" font-family="serif" font-weight="bold" font-size="8" fill="url(#gold)">TILLO</text>
+</svg>
